@@ -113,7 +113,6 @@ class Run:
 
 
 
-
 class Boy:
     def __init__(self):
         self.x, self.y = 400, 50
